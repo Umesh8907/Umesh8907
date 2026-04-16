@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a software developer with 3+ years of experience building scalable web and mobile applications. Currently working at Berry Bird Technology Pvt. Ltd., I specialize in full-stack development with a strong focus on modern JavaScript/TypeScript ecosystems.<br><br>🔭 I’m currently working on<br><br>Infano.care – a live healthcare platform focused on women’s welfare and empowerment<br>Sailber – a mobility platform (similar to Rapido/Ola/Uber), currently under development<br><br>🤝 I’m looking to collaborate on<br><br>Scalable web/mobile applications<br>System design-heavy projects and performance optimization<br><br>🛠 I’m looking for help with<br><br>Advanced system design patterns<br>Scaling distributed systems and infrastructure<br><br>🌱 I’m currently learning<br><br>Advanced DevOps & cloud infrastructure<br>High-level system architecture and performance tuning<br><br>💬 Ask me about<br><br>React, Next.js, React Native<br>Backend systems with Express, MongoDB, PostgreSQL<br>State management (Zustand, React Query, Redux Toolkit)<br>System design (LLD, HLD)<br><br>⚡ Fun fact<br>I blend development with design — I also work with Figma, UI/UX, Illustrator, and Photoshop to build visually polished products.
+Software Developer with 3+ years of experience at Berry Bird Technology Pvt. Ltd.<br>Focused on building scalable web & mobile applications using modern tech.<br><br>🔭 Working on: Infano.care (live), Sailber (in progress)<br>🌱 Learning: Advanced DevOps & System Design<br>💬 Ask me about: React, Next.js, React Native, Express, MongoDB, PostgreSQL<br>⚡ Fun fact: I also do UI/UX & graphic design<br>🛠 Tech Stack<br><br>Frontend: React, Next.js, React Native, TypeScript<br>Backend: Express.js, Node.js<br>Database: MongoDB, PostgreSQL<br>DevOps: Docker, CI/CD, Remote Infrastructure<br>State Management: Zustand, React Query, Redux Toolkit<br><br>🧠 Other Skills<br><br>System Design (LLD, HLD) • Debugging • Testing • Networking<br>Figma • Illustrator • Photoshop • UI/UX
 
 
 ## 🌐 Socials:
@@ -14,9 +14,6 @@ I’m a software developer with 3+ years of experience building scalable web and
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Umesh8907&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Umesh8907&limit=5&theme=dark&combine_all_yearly_contributions=true)
